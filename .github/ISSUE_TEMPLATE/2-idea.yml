@@ -1,0 +1,9 @@
+name: An idea · پیشنهاد
+description: Something you'd like Nahan to do · چیزی که دوست داری نهان انجام بدهد
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: "What would you like? · چه می‌خواهی؟", description: "What would it help you do? · به چه کاری کمک می‌کند؟" }
+    validations: { required: true }

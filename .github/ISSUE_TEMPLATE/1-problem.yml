@@ -1,0 +1,39 @@
+name: Something doesn't work · گزارش مشکل
+description: Tell us what went wrong · بگو چه چیزی درست کار نکرد
+title: "[Problem] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everyone can read this.** Never write your Nahan address, password, recovery key, bot token or Cloudflare key, and hide private file names in pictures.
+
+        **این‌جا را همه می‌بینند.** آدرس نهان، رمز، کلید بازیابی، توکن ربات یا کلید کلودفلر را ننویس، و اسم فایل‌های خصوصی را در عکس بپوشان.
+  - type: textarea
+    id: what
+    attributes: { label: "What happened? · چه شد؟", description: "And what did you expect? · و چه انتظاری داشتی؟" }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: "How can we repeat it? · چطور تکرار می‌شود؟", placeholder: "1. …\n2. …" }
+    validations: { required: true }
+  - type: dropdown
+    id: where
+    attributes:
+      label: "Where? · کجا؟"
+      options:
+        - "Website · نسخهٔ وب"
+        - "Windows 10 or 11 · ویندوز ۱۰ یا ۱۱"
+        - "Windows 7, 8 or 8.1 · ویندوز ۷، ۸ یا ۸.۱"
+        - "Mac (macOS 13 or newer) · مک"
+        - "Older Mac · مک قدیمی"
+        - "Android · اندروید"
+        - "iPhone or iPad · آیفون یا آیپد"
+        - "Make your Nahan page · صفحهٔ ساخت نهان"
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: "Version · نسخه", description: "In Nahan, Settings › Updates · در نهان، تنظیمات › به‌روزرسانی‌ها" }
+  - type: textarea
+    id: more
+    attributes: { label: "Kind of file, picture, or anything else · نوع فایل، عکس یا هر چیز دیگر" }

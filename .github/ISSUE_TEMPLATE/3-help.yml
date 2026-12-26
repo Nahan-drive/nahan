@@ -1,0 +1,24 @@
+name: Help with installing · کمک برای نصب
+description: You're stuck in the guide · در راهنما گیر کرده‌ای
+title: "[Help] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everyone can read this.** Never write a key, token, password or your setup link. · **این‌جا را همه می‌بینند.** کلید، توکن، رمز یا لینک راه‌اندازی را ننویس.
+  - type: dropdown
+    id: part
+    attributes:
+      label: "Which part? · کدام بخش؟"
+      options:
+        - "1 · Cloudflare"
+        - "2 · Telegram"
+        - "3 · Password and recovery key · رمز و کلید بازیابی"
+        - "4 · Installing the app · نصب برنامه"
+        - "Updating · به‌روزرسانی"
+    validations: { required: true }
+  - type: textarea
+    id: see
+    attributes: { label: "What do you see? · چه می‌بینی؟" }
+    validations: { required: true }

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem · ایراد امنیتی
+    url: https://github.com/Nahan-drive/nahan/security/advisories/new
+    about: Please tell us privately · لطفاً خصوصی بگو
+  - name: Installation guide · راهنمای نصب
+    url: https://github.com/Nahan-drive/nahan/blob/main/INSTALL.md
+    about: Step by step, with pictures · مرحله به مرحله با تصویر
